@@ -181,7 +181,7 @@ Stop all nodes in Site 2 simultaneously. Only 4 nodes will remain active in Site
 podman rm -f valkey-server-702{1..8}
  ```
 
-ecause quorum is lost, the client test script will encounter HTTP 500 errors as hash slots become unavailable:
+Because quorum is lost, the client test script will encounter HTTP 500 errors as hash slots become unavailable:
 
 Example Errors
 
