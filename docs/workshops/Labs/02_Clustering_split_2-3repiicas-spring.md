@@ -169,6 +169,7 @@ View Cluster Details
 
 The auto heal will eventually maintain a cluster (state=0k)
 
+
 ```shell
 podman exec -it valkey-server-7016 valkey-cli -p 7016 cluster info | grep cluster_state
 ```
