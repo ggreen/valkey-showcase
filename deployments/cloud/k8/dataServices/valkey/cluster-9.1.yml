@@ -1,0 +1,25 @@
+apiVersion: data.tanzu.vmware.com/v1
+kind: ValkeyCluster
+metadata:
+  name: my-valkey-cluster
+  namespace: tanzu-for-valkey-on-kubernetes
+spec:
+  valkeyVersion:
+    name: valkey-9.1.0
+  kubernetesConfig:
+    serviceType: LoadBalancer
+  valkeyClusterConfig:
+    primaries: 3
+    replicas: 0
+  persistence:
+    storageSize: 1Gi
+    rdb:
+      entries:
+        - seconds: "900"
+          changes: "1"
+        - seconds: "300"
+          changes: "10"
+  resources:
+    instance:
+      requests:
+        cpu: 0.25m
