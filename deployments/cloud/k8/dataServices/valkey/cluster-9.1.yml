@@ -22,4 +22,8 @@ spec:
   resources:
     instance:
       requests:
-        cpu: 0.25m
+        cpu: 100m
+        memory: 512Mi
+      limits:
+        cpu: 100m
+        memory: 512Mi
